@@ -1,5 +1,5 @@
 # 💫 About Me:
-fun main() {<br>BCA Graduate | Android Development | Web Development |<br> Kotlin |Open to Opportunities | Building Projects... <br>}<br>if("Life sucks"){<br>print("Damn")<br>}else{<br>print("it was good")<br>}
+fun main() {<br>Vibe Coder | Ai Assisted coder | Android Development | Web Development |<br> Kotlin |Open to Opportunities | Building Projects... <br>}<br>if("Life sucks"){<br>print("Damn")<br>}else{<br>print("it was good")<br>}
 
 
 ## 🌐 Socials:
